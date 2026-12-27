@@ -29,7 +29,7 @@ Go to **Organization → Settings**:
 - **Profile**
   - **Profile picture**: Upload `assets/avatar-org.png` (`512×512`, full-bleed Midnight Glass emblem — no double squircle frame).
   - **Display name**: `Sounder Music Player`
-  - **Description (bio)**: `It's Your Music. Modern hybrid music player for Android.`
+  - **Description (bio)**: `It's Your Music. A modern open-source music player for Android — your local library and online streaming in one place.`
   - **Email**: `soundermusicplayer@gmail.com`
   - **Website URL**: `https://github.com/Sounder-Music-Player/Sounder/releases/latest`
   - **Social links**: `https://ko-fi.com/nov0caina` (and optionally Instagram `https://instagram.com/nov0caina`)
@@ -64,7 +64,7 @@ Go to **Organization → Settings**:
 Open `https://github.com/Sounder-Music-Player/Sounder/settings`:
 
 - **General**
-  - **Description**: `It's Your Music. Modern hybrid local & online music player for Android.`
+  - **Description**: `It's Your Music. A modern open-source music player for Android — your local library and online streaming in one place.`
   - **Website**: `https://github.com/Sounder-Music-Player/Sounder/releases/latest`
   - **Social preview**: Upload `assets/social-preview.png` (`1280×640`).
   - **Features**: Enable **Discussions**, **Issues**, and **Sponsorships** (reads org `FUNDING.yml` — Ko-fi & PayPal only).

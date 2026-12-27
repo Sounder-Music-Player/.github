@@ -104,7 +104,7 @@
     <td width="50%" valign="top">
       <h3>For Listeners</h3>
       <ul>
-        <li><strong>Hybrid Local &amp; Online</strong> — Manage your local library and stream online tracks side by side.</li>
+        <li><strong>Local &amp; Online in One Place</strong> — Play your device's music library and stream new tracks seamlessly.</li>
         <li><strong>Ambient Artwork Glow</strong> — Dynamic radial halos behind covers, artist portraits, and brand emblems.</li>
         <li><strong>Frosted Glass Shell</strong> — Hardware backdrop blur across the mini-player and bottom navigation bar.</li>
         <li><strong>Night &amp; Day Adaptive</strong> — Midnight Slate (<code>#0D1117</code> + <code>#2DD4BF</code>) and Crisp Slate (<code>#F1F5F9</code> + <code>#0D9488</code>).</li>
