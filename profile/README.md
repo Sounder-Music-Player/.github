@@ -18,6 +18,8 @@
 </p>
 
 <p align="center">
+  <a href="https://sounder-music-player.github.io/"><strong>Website</strong></a>
+  &nbsp;&bull;&nbsp;
   <a href="https://github.com/Sounder-Music-Player/Sounder/releases/latest"><strong>Download Latest APK</strong></a>
   &nbsp;&bull;&nbsp;
   <a href="https://github.com/Sounder-Music-Player/Sounder"><strong>Source Code</strong></a>
