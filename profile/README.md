@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="../assets/banner-light.svg">
-    <img alt="Sounder — It's Your Music." src="../assets/banner-dark.svg" width="100%">
+    <img alt="Sounder - It's Your Music." src="../assets/banner-dark.svg" width="100%">
   </picture>
 </p>
 
@@ -31,7 +31,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/ui-showcase.webp">
     <source media="(prefers-color-scheme: light)" srcset="../assets/ui-showcase-day.webp">
-    <img src="../assets/ui-showcase.webp" alt="Sounder UI & System Showcase — Night & Day mobile themes and monochrome media controls" width="920">
+    <img src="../assets/ui-showcase.webp" alt="Sounder UI & System Showcase: Night & Day mobile themes and monochrome media controls" width="920">
   </picture>
 </p>
 
@@ -79,8 +79,8 @@
   <br>
   <table>
     <tr>
-      <th align="center">System Media Player — Expanded</th>
-      <th align="center">System Media Player — Compact</th>
+      <th align="center">System Media Player (Expanded)</th>
+      <th align="center">System Media Player (Compact)</th>
     </tr>
     <tr>
       <td align="center">
@@ -108,23 +108,23 @@
     <td width="50%" valign="top">
       <h3>For Listeners</h3>
       <ul>
-        <li><strong>Local &amp; Online in One Place</strong> — Play your device's music library and stream new tracks seamlessly.</li>
-        <li><strong>Ambient Artwork Glow</strong> — Dynamic radial halos behind covers, artist portraits, and brand emblems.</li>
-        <li><strong>Frosted Glass Shell</strong> — Hardware backdrop blur across the mini-player and bottom navigation bar.</li>
-        <li><strong>Night &amp; Day Adaptive</strong> — Midnight Slate (<code>#0D1117</code> + <code>#2DD4BF</code>) and Crisp Slate (<code>#F1F5F9</code> + <code>#0D9488</code>).</li>
-        <li><strong>Synced Lyrics &amp; Offline Caching</strong> — Karaoke-style scrolling lyrics and background WorkManager downloads.</li>
-        <li><strong>Private by Design</strong> — Zero ads, zero trackers, 100% free and open source (GPLv3).</li>
+        <li><strong>Local &amp; Online in One Place</strong>: Play your device's music library and stream new tracks seamlessly.</li>
+        <li><strong>Ambient Artwork Glow</strong>: Dynamic radial halos behind covers, artist portraits, and brand emblems.</li>
+        <li><strong>Frosted Glass Shell</strong>: Hardware backdrop blur across the mini-player and bottom navigation bar.</li>
+        <li><strong>Night &amp; Day Adaptive</strong>: Midnight Slate (<code>#0D1117</code> + <code>#2DD4BF</code>) and Crisp Slate (<code>#F1F5F9</code> + <code>#0D9488</code>).</li>
+        <li><strong>Synced Lyrics &amp; Offline Caching</strong>: Karaoke-style scrolling lyrics and background WorkManager downloads.</li>
+        <li><strong>Private by Design</strong>: Zero ads, zero trackers, 100% free and open source (GPLv3).</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>For Developers</h3>
       <ul>
-        <li><strong>Modern Kotlin Codebase</strong> — Hilt DI, Coroutines/Flow, Room persistence, and Material 3 components.</li>
-        <li><strong>Patched Media3 ExoPlayer</strong> — Native NDK audio pipeline with gapless playback and ReplayGain.</li>
-        <li><strong>Resilient Background Sync</strong> — WorkManager-driven offline downloads and non-intrusive update checks.</li>
-        <li><strong>Global Localization</strong> — 61 language bundles checked by automated parity unit tests.</li>
-        <li><strong>Clean GPLv3 Lineage</strong> — Thoughtfully extended derivative of <a href="https://github.com/OxygenCobalt/Auxio">Auxio</a> (v4.1.5).</li>
-        <li><strong>Welcoming Community</strong> — Clear <a href="https://github.com/Sounder-Music-Player/.github/blob/main/CONTRIBUTING.md">contributing guide</a>, Issue Forms, and Discussions.</li>
+        <li><strong>Modern Kotlin Codebase</strong>: Hilt DI, Coroutines/Flow, Room persistence, and Material 3 components.</li>
+        <li><strong>Patched Media3 ExoPlayer</strong>: Native NDK audio pipeline with gapless playback and ReplayGain.</li>
+        <li><strong>Resilient Background Sync</strong>: WorkManager-driven offline downloads and non-intrusive update checks.</li>
+        <li><strong>Global Localization</strong>: 61 language bundles checked by automated parity unit tests.</li>
+        <li><strong>Clean GPLv3 Lineage</strong>: Thoughtfully extended derivative of <a href="https://github.com/OxygenCobalt/Auxio">Auxio</a> (v4.1.5).</li>
+        <li><strong>Welcoming Community</strong>: Clear <a href="https://github.com/Sounder-Music-Player/.github/blob/main/CONTRIBUTING.md">contributing guide</a>, Issue Forms, and Discussions.</li>
       </ul>
     </td>
   </tr>

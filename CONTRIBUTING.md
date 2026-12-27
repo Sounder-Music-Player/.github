@@ -49,5 +49,5 @@ cd Sounder
 
 ## Questions & Security
 - **Community questions**: [GitHub Discussions](https://github.com/Sounder-Music-Player/Sounder/discussions)
-- **Security issues**: See [SECURITY.md](SECURITY.md) — never post vulnerabilities in public issues.
+- **Security issues**: See [SECURITY.md](SECURITY.md), never post vulnerabilities in public issues.
 - **Code of Conduct**: By participating, you agree to abide by our [Code of Conduct](CODE_OF_CONDUCT.md).
