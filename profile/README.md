@@ -28,7 +28,11 @@
 </p>
 
 <p align="center">
-  <img src="../assets/ui-showcase.webp" alt="Sounder UI & System Showcase — Night & Day mobile themes and monochrome media controls" width="920">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/ui-showcase.webp">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/ui-showcase-day.webp">
+    <img src="../assets/ui-showcase.webp" alt="Sounder UI & System Showcase — Night & Day mobile themes and monochrome media controls" width="920">
+  </picture>
 </p>
 
 <details>
